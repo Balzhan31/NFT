@@ -1,0 +1,10 @@
+{
+  "name": "Certificate #2",
+  "description": "Graduation certificate",
+  "image": "ipfs://bafybeiewb5hfsw6qkqepkw674zrtbnmt5fqg3ostwythgcn7lq5drzztdu/2.png",
+  "attributes": [
+    { "trait_type": "Student Name", "value": "Zhaina" },
+    { "trait_type": "Program", "value": "Business Analyst" },
+    { "trait_type": "Grade", "value": "A" }
+  ]
+}

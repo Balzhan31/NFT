@@ -1,0 +1,10 @@
+{
+  "name": "Certificate #6",
+  "description": "Graduation certificate",
+  "image": "ipfs://bafybeicznkp6fuogohqxmhmua5nhnxdt7affzlkcd7jtwzmidc7vlq2lgm/6.png",
+  "attributes": [
+    { "trait_type": "Student Name", "value": "Zhanelya" },
+    { "trait_type": "Program", "value": "Physics Scientist" },
+    { "trait_type": "Grade", "value": "A" }
+  ]
+}

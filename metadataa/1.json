@@ -1,0 +1,10 @@
+{
+  "name": "Certificate #1",
+  "description": "Graduation certificate",
+  "image": "ipfs://bafybeifo2fvvi5mn423dbdvypqktg2qvq42coxzg6wzze5zwcvcsgts5yuu/1.png",
+  "attributes": [
+    { "trait_type": "Student Name", "value": "Balzhan" },
+    { "trait_type": "Program", "value": "UI/UX Designer" },
+    { "trait_type": "Grade", "value": "A" }
+  ]
+}

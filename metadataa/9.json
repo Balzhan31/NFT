@@ -1,0 +1,10 @@
+{
+  "name": "Certificate #9",
+  "description": "Graduation certificate",
+  "image": "ipfs://bafybeigon6z7ajo2dxypbmut2wrnfumgzfsup5i4cu2qxl3a5upumwsuqu/9.png",
+  "attributes": [
+    { "trait_type": "Student Name", "value": "Zhanel" },
+    { "trait_type": "Program", "value": "IOS Developer" },
+    { "trait_type": "Grade", "value": "A" }
+  ]
+}

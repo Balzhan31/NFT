@@ -1,0 +1,10 @@
+{
+  "name": "Certificate #3",
+  "description": "Graduation certificate",
+  "image": "ipfs://bafybeifz5g5nuuztp7wf2nuv4rmx3prijxyjgnvc4spgw5mcaxfiskjiua/3.png",
+  "attributes": [
+    { "trait_type": "Student Name", "value": "Ayazhan" },
+    { "trait_type": "Program", "value": "Data Analyst" },
+    { "trait_type": "Grade", "value": "A" }
+  ]
+}

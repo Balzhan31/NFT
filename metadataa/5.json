@@ -1,0 +1,10 @@
+{
+  "name": "Certificate #5",
+  "description": "Graduation certificate",
+  "image": "ipfs://bafybeihucbk4d7fbvlfupxqbmtfka2evbh6gwdpstukumbhu75ljurdl3q/5.png",
+  "attributes": [
+    { "trait_type": "Student Name", "value": "Dilyara" },
+    { "trait_type": "Program", "value": "Software Engineer" },
+    { "trait_type": "Grade", "value": "A" }
+  ]
+}

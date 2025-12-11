@@ -1,0 +1,10 @@
+{
+  "name": "Certificate #8",
+  "description": "Graduation certificate",
+  "image": "ipfs://bafybeigunwgw5ydwdjdelr6t4icf2mg4qeoxp45h7tbdujr7b7nmnb6wiu/8.png",
+  "attributes": [
+    { "trait_type": "Student Name", "value": "Viktoriya" },
+    { "trait_type": "Program", "value": "IT Audit" },
+    { "trait_type": "Grade", "value": "A" }
+  ]
+}

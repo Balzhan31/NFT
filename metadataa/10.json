@@ -1,0 +1,10 @@
+{
+  "name": "Certificate #10",
+  "description": "Graduation certificate",
+  "image": "ipfs://Rbafybeifaidivzvr2nyetmawna46mrkhgewhyro52j5zgbowwrjegkgbv4q/10.png",
+  "attributes": [
+    { "trait_type": "Student Name", "value": "Dariya" },
+    { "trait_type": "Program", "value": "System Analyst" },
+    { "trait_type": "Grade", "value": "A" }
+  ]
+}

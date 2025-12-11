@@ -1,0 +1,10 @@
+{
+  "name": "Certificate #4",
+  "description": "Graduation certificate",
+  "image": "ipfs://bafybeidwcz7yiq4n5zas55zxcwtntfqgxpwwi4y5o5tacz55do2at47ylm/4.png",
+  "attributes": [
+    { "trait_type": "Student Name", "value": "Anuza" },
+    { "trait_type": "Program", "value": "Data Scientist" },
+    { "trait_type": "Grade", "value": "A" }
+  ]
+}

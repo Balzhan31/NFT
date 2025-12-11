@@ -1,0 +1,10 @@
+{
+  "name": "Certificate #7",
+  "description": "Graduation certificate",
+  "image": "ipfs://bafybeif6xgvxl2imtk7nucg6xsg2et4uoj7wl362n66esljdfp4jhjr7qy/7.png",
+  "attributes": [
+    { "trait_type": "Student Name", "value": "Asselya" },
+    { "trait_type": "Program", "value": "Cybersecirity" },
+    { "trait_type": "Grade", "value": "A" }
+  ]
+}
