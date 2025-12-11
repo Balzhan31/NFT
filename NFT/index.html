@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Graduate NFT Gallery</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Graduate NFT Certificates</h1>
+        <button id="connectBtn">Connect Wallet</button>
+    </header>
+
+    <section class="filters">
+        <input type="text" id="searchName" placeholder="Search by student name">
+        <input type="text" id="filterProgram" placeholder="Filter by program">
+        <input type="text" id="filterGrade" placeholder="Filter by grade">
+        <button id="applyFilters">Apply</button>
+    </section>
+
+    <section id="nftContainer" class="nft-container">
+        <!-- сертификаты будут подгружаться сюда -->
+    </section>
+
+    <script src="app.js"></script>
+</body>
+</html>
